@@ -4,13 +4,11 @@ import CardList from '../../Components/CardList/CardList'
 
 interface Props { }
 
-const HomePage: React.FC<Props> = (props: Props): JSX.Element => {
-    return (
-        <div>
-            <Search />
-            <CardList />
-        </div>
-    )
-}
+const HomePage: React.FC<Props> = (): JSX.Element => (
+    <div>
+        <Search />
+        <CardList />
+    </div>
+)
 
 export default HomePage
