@@ -3,9 +3,10 @@ name: CI/CD Pipeline
 on:
   push:
     branches:
-      - main
-      - staging
+      - homebranch
   pull_request:
+    branches:
+      - homebranch
 
 jobs:
   build:
@@ -23,11 +24,8 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Run tests (optional)
-        run: npm run test
+      - name: Run tests
+        run: npm run test # optional
 
       - name: Build project
         run: npm run build
-
-      # Optional: Deploy to Vercel or Netlify
-      # You can add deployment steps here
